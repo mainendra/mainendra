@@ -5,7 +5,7 @@
 - 🔭 I'm currently working on **JavaScript / TypeScript project**
 - 🌱 I'm currently learning **SolidJS**, **Svelte** and **Rust**
 - 📝 Gist [https://gist.github.com/mainendra](https://gist.github.com/mainendra)
-- 📄 Know about my experiences [https://mainendra.github.io](https://mainendra.github.io)
+- 📄 Know about my experiences [https://mainendra.devntools.com](https://mainendra.devntools.com)
 - ⚡ I use Neovim btw
 
 ### Blogs posts
