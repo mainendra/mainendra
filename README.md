@@ -13,7 +13,7 @@
 - [terminal UI for git 🤩](https://dev.to/mainendra/terminal-ui-for-git-283p)
 - [How to use npm package without build tool?](https://dev.to/mainendra/how-to-use-npm-package-without-build-tool-5dil)
 - [neovim as IDE](https://dev.to/mainendra/neovim-as-ide-1cnp)
-- [asdf](https://dev.to/mainendra/asdf-what--2p20)
+- [mise](https://dev.to/mainendra/mise-what-asdf-but-faster-249d)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
